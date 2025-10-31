@@ -7,7 +7,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/onsi/gomega/internal/gutil"
+	"github.com/onsi/gomega/ntrnl/gutil"
 )
 
 const CACHE_EXT = ".gmeasure-cache"

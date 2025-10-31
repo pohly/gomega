@@ -9,7 +9,7 @@ import (
 
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
-	"github.com/onsi/gomega/internal"
+	"github.com/onsi/gomega/ntrnl"
 )
 
 func TestInternal(t *testing.T) {
@@ -36,7 +36,7 @@ func NewInstrumentedGomega() *InstrumentedGomega {
 	out.G.THelper = func() {
 		pc, _, _, _ := runtime.Caller(1)
 		f := runtime.FuncForPC(pc)
-		funcName := strings.TrimPrefix(f.Name(), "github.com/onsi/gomega/internal.")
+		funcName := strings.TrimPrefix(f.Name(), "github.com/onsi/gomega/ntrnl.")
 		out.RegisteredHelpers = append(out.RegisteredHelpers, funcName)
 	}
 

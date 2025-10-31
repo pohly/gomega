@@ -9,7 +9,7 @@ import (
 
 	"github.com/onsi/gomega/gbytes"
 	"github.com/onsi/gomega/ghttp/protobuf"
-	"github.com/onsi/gomega/internal/gutil"
+	"github.com/onsi/gomega/ntrnl/gutil"
 	"google.golang.org/protobuf/proto"
 
 	. "github.com/onsi/ginkgo/v2"

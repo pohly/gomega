@@ -5,7 +5,7 @@ import (
 
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
-	"github.com/onsi/gomega/internal/gutil"
+	"github.com/onsi/gomega/ntrnl/gutil"
 	. "github.com/onsi/gomega/matchers"
 )
 

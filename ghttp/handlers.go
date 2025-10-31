@@ -14,7 +14,7 @@ import (
 
 	"github.com/onsi/gomega"
 	. "github.com/onsi/gomega"
-	"github.com/onsi/gomega/internal/gutil"
+	"github.com/onsi/gomega/ntrnl/gutil"
 	"github.com/onsi/gomega/types"
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/protoadapt"

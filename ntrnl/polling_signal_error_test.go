@@ -6,7 +6,7 @@ import (
 
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
-	"github.com/onsi/gomega/internal"
+	"github.com/onsi/gomega/ntrnl"
 )
 
 var _ = Describe("PollingSignalError", func() {

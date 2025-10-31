@@ -18,7 +18,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/onsi/gomega/internal"
+	"github.com/onsi/gomega/ntrnl"
 	"github.com/onsi/gomega/types"
 )
 

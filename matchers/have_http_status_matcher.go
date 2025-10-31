@@ -8,7 +8,7 @@ import (
 	"strings"
 
 	"github.com/onsi/gomega/format"
-	"github.com/onsi/gomega/internal/gutil"
+	"github.com/onsi/gomega/ntrnl/gutil"
 )
 
 type HaveHTTPStatusMatcher struct {
