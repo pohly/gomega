@@ -236,7 +236,7 @@ func (matcher *HaveLeakedMatcher) listGoroutines(gs []Goroutine, indentation uin
 			if linenoIdx := strings.LastIndex(location, ":"); linenoIdx >= 0 {
 				location, lineno = location[:linenoIdx], location[linenoIdx+1:]
 			}
-			location = formatFilename(location) + ":" + lineno
+			location = FormatFilename(location) + ":" + lineno
 			// Add to compact backtrace
 			buff.WriteString(calledFuncName)
 			buff.WriteString(" at ")
@@ -287,11 +287,11 @@ nextgoroutine:
 	return gs, nil
 }
 
-// formatFilename takes the ReportFilenameWithPath setting into account to
+// FormatFilename takes the ReportFilenameWithPath setting into account to
 // either return the full specified filename with a path or alternatively
 // shortening it to contain only the package name and the filename, but not the
 // full path.
-func formatFilename(filename string) string {
+func FormatFilename(filename string) string {
 	if ReportFilenameWithPath {
 		return filename
 	}

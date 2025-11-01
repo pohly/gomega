@@ -2,9 +2,6 @@ package gleak
 
 import (
 	"fmt"
-	"sort"
-	"strconv"
-	"strings"
 
 	"github.com/onsi/gomega/format"
 )
@@ -25,23 +22,6 @@ func G(actual any, matchername string) (Goroutine, error) {
 	return Goroutine{},
 		fmt.Errorf("%s matcher expects a Goroutine or *Goroutine.  Got:\n%s",
 			matchername, format.Object(actual, 1))
-}
-
-// goids returns a (sorted) list of Goroutine IDs in textual format.
-func goids(gs []Goroutine) string {
-	ids := make([]uint64, len(gs))
-	for idx, g := range gs {
-		ids[idx] = g.ID
-	}
-	sort.Sort(Uint64Slice(ids))
-	var buff strings.Builder
-	for idx, id := range ids {
-		if idx > 0 {
-			buff.WriteString(", ")
-		}
-		buff.WriteString(strconv.FormatInt(int64(id), 10))
-	}
-	return buff.String()
 }
 
 // Uint64Slice implements the sort.Interface for a []uint64 to sort in

@@ -3,7 +3,7 @@ package matchers_test
 import (
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
-	"github.com/onsi/gomega/matchers/internal/miter"
+	"github.com/onsi/gomega/matchers/ntrnl/miter"
 )
 
 var _ = Describe("HaveExactElements", func() {

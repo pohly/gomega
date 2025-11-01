@@ -4,7 +4,7 @@ import (
 	"fmt"
 
 	"github.com/onsi/gomega/format"
-	"github.com/onsi/gomega/matchers/internal/miter"
+	"github.com/onsi/gomega/matchers/ntrnl/miter"
 	"github.com/onsi/gomega/matchers/support/goraph/bipartitegraph"
 )
 

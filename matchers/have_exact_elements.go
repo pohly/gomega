@@ -5,7 +5,7 @@ import (
 	"reflect"
 
 	"github.com/onsi/gomega/format"
-	"github.com/onsi/gomega/matchers/internal/miter"
+	"github.com/onsi/gomega/matchers/ntrnl/miter"
 )
 
 type mismatchFailure struct {

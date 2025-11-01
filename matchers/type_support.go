@@ -16,7 +16,7 @@ import (
 	"fmt"
 	"reflect"
 
-	"github.com/onsi/gomega/matchers/internal/miter"
+	"github.com/onsi/gomega/matchers/ntrnl/miter"
 )
 
 type omegaMatcher interface {
