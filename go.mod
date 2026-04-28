@@ -5,7 +5,7 @@ go 1.25.2
 require (
 	github.com/golang/protobuf v1.2.0
 	golang.org/x/net v0.0.0-20180906233101-161cd47e91fd
-	gopkg.in/yaml.v2 v2.2.1
+	gopkg.in/yaml.v2 v2.2.4
 )
 
 require (
